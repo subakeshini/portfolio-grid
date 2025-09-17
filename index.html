@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio Grid with Filters</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    /* Hover effects */
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Hide elements initially for filtering */
+    .portfolio-card {
+      display: none;
+    }
+
+    .portfolio-card.show {
+      display: block;
+    }
+
+    /* Responsive grid */
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+
+  <h2 class="text-center mb-4">My Portfolio</h2>
+
+  <!-- Filter Buttons -->
+  <div class="d-flex justify-content-center mb-4">
+    <div class="btn-group" role="group" aria-label="Filter Projects">
+      <button type="button" class="btn btn-primary active" data-filter="all">All</button>
+      <button type="button" class="btn btn-outline-primary" data-filter="web">Web</button>
+      <button type="button" class="btn btn-outline-primary" data-filter="mobile">Mobile</button>
+      <button type="button" class="btn btn-outline-primary" data-filter="design">Design</button>
+    </div>
+  </div>
+
+  <!-- Portfolio Grid -->
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-sm-6 col-md-4 h-28 portfolio-card web show">
+      <div class="card">
+        <img src="https://th.bing.com/th/id/R.911239764f43c44d5d4c1048a20f911b?rik=N6gbJtKMBxmdAA&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fweb-development-png-web-development-1100.png&ehk=kzxKSpxQ0dAThkb83dMDdTdKpkTtvsFYXOXsM6pmihw%3d&risl=&pid=ImgRaw&r=0"  alt="Web Project 1">
+        <div class="card-body">
+          <h5 class="card-title">Web Project </h5>
+          <p class="card-text">A responsive web application built with HTML, CSS, and JS.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-sm-6 col-md-4 h-48 portfolio-card mobile show">
+      <div class="card">
+        <img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-52163,resizemode-75,msid-46065504/jobs/7-things-mobile-app-developers-should-focus-on.jpg"  alt="Mobile App 1">
+        <div class="card-body">
+          <h5 class="card-title">Mobile App </h5>
+          <p class="card-text">An Android/iOS app for task management.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-sm-6 col-md-4 h-48 portfolio-card design show">
+      <div class="card">
+        <img src="https://png.pngtree.com/background/20211217/original/pngtree-ui-ux-development-design-background-concept-picture-image_1568355.jpg"  alt="Design Project 1">
+        <div class="card-body">
+          <h5 class="card-title">Design Project </h5>
+          <p class="card-text">Creative UI/UX design for a finance dashboard.</p>
+        </div>
+      </div>
+    </div>
+
+    
+
+
+</div>
+
+
+
+</body>
+</html>
